@@ -1,55 +1,118 @@
 {
- "date": "2026年12月05日",
+ "date": "2026年12月06日",
  "lead": "",
  "items": [
   {
    "source": "NHK",
-   "title": "トランプ大統領の“政敵”ボルトン元補佐官に禁錮6か月の実刑",
+   "title": "前橋 クマが地下水路から逃げ出す 周辺で相次ぎ2人襲われけが",
    "summary": "",
    "category": "",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261205de86686"
+   "link": "https://news.web.nhk/newsweb/na/nd-20261206de86942"
   },
   {
    "source": "NHK",
-   "title": "【気象解説動画】季節外れの大雨に注意",
+   "title": "福岡 大分 佐賀に「線状降水帯直前予測」発表 気象庁",
    "summary": "",
    "category": "",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261205de86680"
+   "link": "https://news.web.nhk/newsweb/na/nd-20261206de86934"
   },
   {
    "source": "NHK",
-   "title": "福岡県議会 海外活動経費の水増し 少なくとも4年前から",
+   "title": "福岡 朝倉 市内全域に避難指示 危険な場所から全員避難を",
    "summary": "",
    "category": "",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261204de86639"
+   "link": "https://news.web.nhk/newsweb/na/nd-20261206de86976"
   },
   {
    "source": "NHK",
-   "title": "IMO 船舶の排出削減ルール合意見送り 発効時期遅れる見通し",
+   "title": "福岡 大分 佐賀に「線状降水帯直前予測」土砂災害など厳重警戒",
    "summary": "",
    "category": "",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261205de86685"
+   "link": "https://news.web.nhk/newsweb/na/nd-20261206de86923"
   },
   {
    "source": "NHK",
-   "title": "ナスダック株価指数 2％超下落 AI関連銘柄に売り注文広がる",
+   "title": "フアンCEO 疑惑の女性と一緒の部屋にパソコン放置 議事録公開",
    "summary": "",
    "category": "",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261205de86664"
+   "link": "https://news.web.nhk/newsweb/na/nd-20261206de86910"
   },
   {
    "source": "NHK",
-   "title": "消費税減税法案 与党“審議重ね成立を”野党“任命責任追及”",
+   "title": "SNS「日本旅行やめた」投稿相次ぐ 感情刺激して収益得る目的か",
    "summary": "",
    "category": "",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261204de86640"
+   "link": "https://news.web.nhk/newsweb/na/nd-20261205de86900"
   },
   {
    "source": "NHK",
-   "title": "トランプ大統領 “フアンCEO 会社を去る理由は見当たらず”",
+   "title": "イスラエル最大野党党首 6日にも「政権樹立可能」と報告か",
    "summary": "",
    "category": "",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261205de86663"
+   "link": "https://news.web.nhk/newsweb/na/nd-20261206de86943"
+  },
+  {
+   "source": "朝日新聞",
+   "title": "ホッキョクグマ「モモ太」1歳の誕生日、氷のケーキでお祝い　秋田",
+   "summary": "",
+   "category": "",
+   "link": "http://www.asahi.com/articles/ASVD43T3XVD4UBUB005M.html?ref=rss"
+  },
+  {
+   "source": "朝日新聞",
+   "title": "「介護で生活苦しくなる」　父親を殺そうとした疑い、38歳男逮捕",
+   "summary": "",
+   "category": "",
+   "link": "http://www.asahi.com/articles/ASVD6020LVD6ULZU00DM.html?ref=rss"
+  },
+  {
+   "source": "朝日新聞",
+   "title": "捕獲対象の個体か、前橋でクマが出没　2人襲われけが、命に別条なし",
+   "summary": "",
+   "category": "",
+   "link": "http://www.asahi.com/articles/ASVD57J3BVD5UHNB006M.html?ref=rss"
+  },
+  {
+   "source": "朝日新聞",
+   "title": "「気球から人が落ちた」と通報、イベントで男性死亡　神奈川・清川村",
+   "summary": "",
+   "category": "",
+   "link": "http://www.asahi.com/articles/ASVD57XD5VD5ULOB009M.html?ref=rss"
+  },
+  {
+   "source": "朝日新聞",
+   "title": "絶えぬバイクの駐車違反　車道にピクトグラムを表示、都内で効果検証",
+   "summary": "",
+   "category": "",
+   "link": "http://www.asahi.com/articles/ASVD52TN2VD5UTIL00WM.html?ref=rss"
+  },
+  {
+   "source": "朝日新聞",
+   "title": "「校長に負担させるのは問題」3700万円自腹、識者が問う市の責任",
+   "summary": "",
+   "category": "",
+   "link": "http://www.asahi.com/articles/ASVD31D0SVD3PTIL011M.html?ref=rss"
+  },
+  {
+   "source": "朝日新聞",
+   "title": "特殊詐欺広報コンテスト「まずは、疑え」佐賀県立高など10作品入賞",
+   "summary": "",
+   "category": "",
+   "link": "http://www.asahi.com/articles/ASVD42QBGVD4UTIL00ZM.html?ref=rss"
+  },
+  {
+   "source": "朝日新聞",
+   "title": "町田消防署で消防士が暴行、負傷させたか　罰金20万円の略式命令",
+   "summary": "",
+   "category": "",
+   "link": "http://www.asahi.com/articles/ASVD42J5CVD4OXIE03BM.html?ref=rss"
+  },
+  {
+   "source": "朝日新聞",
+   "title": "東京ドームシティ従業員死亡事故　「容疑者不詳」で書類送検　警視庁",
+   "summary": "",
+   "category": "",
+   "link": "http://www.asahi.com/articles/ASVD43G8XVD4UTIL00DM.html?ref=rss"
   },
   {
    "source": "朝日新聞",
@@ -59,277 +122,214 @@
    "link": "http://www.asahi.com/articles/ASVD236SMVD2OXIE05MM.html?ref=rss"
   },
   {
-   "source": "朝日新聞",
-   "title": "馬喰町駅突き落とし、女性たちに与えた恐怖　フェミサイドから考える",
+   "source": "毎日新聞",
+   "title": "MMXの次のサンプルリターンは？　探査機のコストも抑えた3案",
    "summary": "",
    "category": "",
-   "link": "http://www.asahi.com/articles/ASVD31R51VD3UTIL00ZM.html?ref=rss"
-  },
-  {
-   "source": "朝日新聞",
-   "title": "財布・鍵が隠された状態で発見、夫が関与か　三重・いなべの遺棄事件",
-   "summary": "",
-   "category": "",
-   "link": "http://www.asahi.com/articles/ASVD430S1VD4ONFB005M.html?ref=rss"
-  },
-  {
-   "source": "朝日新聞",
-   "title": "「かの国は朝から晩まで抗日映画」小池都知事、突き落とし事件で言及",
-   "summary": "",
-   "category": "",
-   "link": "http://www.asahi.com/articles/ASVD44Q83VD4OXIE061M.html?ref=rss"
-  },
-  {
-   "source": "朝日新聞",
-   "title": "タクシー運転手、送迎した女性客の部屋で性的暴行疑い「欲情した」",
-   "summary": "",
-   "category": "",
-   "link": "http://www.asahi.com/articles/ASVD44H0YVD4UTIL01FM.html?ref=rss"
-  },
-  {
-   "source": "朝日新聞",
-   "title": "開示証拠は「目的外使用禁止」と検察が注意　日野町事件弁護団は批判",
-   "summary": "",
-   "category": "",
-   "link": "http://www.asahi.com/articles/ASVD446R4VD4OXIE032M.html?ref=rss"
-  },
-  {
-   "source": "朝日新聞",
-   "title": "自治体側に4.4億円支払い命令　敦賀ごみ処分、差し戻し控訴審判決",
-   "summary": "",
-   "category": "",
-   "link": "http://www.asahi.com/articles/ASVD43JSNVD4OIPE013M.html?ref=rss"
-  },
-  {
-   "source": "朝日新聞",
-   "title": "アレフ関係者宅でピンポン100回以上　公安調査官、刑事裁判へ",
-   "summary": "",
-   "category": "",
-   "link": "http://www.asahi.com/articles/ASVD435H6VD4OIPE00MM.html?ref=rss"
-  },
-  {
-   "source": "朝日新聞",
-   "title": "女子高校生を殺害し、クローゼットに遺棄　被告に懲役20年判決",
-   "summary": "",
-   "category": "",
-   "link": "http://www.asahi.com/articles/ASVD43CLWVD4OIPE013M.html?ref=rss"
-  },
-  {
-   "source": "朝日新聞",
-   "title": "大阪・藤井寺の長屋火災、ほぼ消し止められる　けが人の情報なし",
-   "summary": "",
-   "category": "",
-   "link": "http://www.asahi.com/articles/ASVD42Q41VD4PQIP01HM.html?ref=rss"
+   "link": "https://mainichi.jp/articles/20261206/k00/00m/040/035000c"
   },
   {
    "source": "毎日新聞",
-   "title": "今年度予算0円で工事発注へ　徳島県の「ゼロ県債」、その狙いは",
+   "title": "下関らしいクリスマス　ホテルの外壁に巨大ツリー、フグも登場",
    "summary": "",
    "category": "",
-   "link": "https://mainichi.jp/articles/20261204/k00/00m/310/293000c"
+   "link": "https://mainichi.jp/articles/20261205/k00/00m/310/067000c"
   },
   {
    "source": "毎日新聞",
-   "title": "「胸を張って生きて」ハルモニがキムチに託して伝えたかったこと",
+   "title": "AI時代こそ高まる自筆の価値　企業トップを圧倒した書の力とは",
    "summary": "",
    "category": "",
-   "link": "https://mainichi.jp/articles/20261205/k00/00m/040/025000c"
+   "link": "https://mainichi.jp/articles/20261204/k00/00m/200/290000c"
   },
   {
    "source": "毎日新聞",
-   "title": "長い「連節バス」は増える？　運転手不足に対応、価格は1億円",
+   "title": "日本大麻を高級繊維に　三重大など産学連携で世界に発信へ",
    "summary": "",
    "category": "",
-   "link": "https://mainichi.jp/articles/20261205/k00/00m/040/016000c"
+   "link": "https://mainichi.jp/articles/20261203/k00/00m/310/319000c"
   },
   {
    "source": "毎日新聞",
-   "title": "完全数「28」を背負った大投手　小川洋子さんが悼む江夏豊さん",
+   "title": "福岡、佐賀、大分に線状降水帯直前予測　気象庁が注意呼びかけ",
    "summary": "",
    "category": "",
-   "link": "https://mainichi.jp/articles/20261203/k00/00m/050/121000c"
+   "link": "https://mainichi.jp/articles/20261206/k00/00m/040/017000c"
   },
   {
    "source": "毎日新聞",
-   "title": "父母のルーツ「太地」訪ねた日系2世　海を渡った若者たちの歴史",
+   "title": "こけし工人57人の力作並ぶ　山形で「みちのくこけしまつり」",
    "summary": "",
    "category": "",
-   "link": "https://mainichi.jp/articles/20261202/k00/00m/310/121000c"
+   "link": "https://mainichi.jp/articles/20261205/k00/00m/310/065000c"
   },
   {
    "source": "毎日新聞",
-   "title": "ボルトン元米補佐官に実刑判決　トランプ氏批判の書籍に機密利用",
+   "title": "前橋の市街地でクマに襲われ2人けが　捕獲作業中の個体が脱走か",
    "summary": "",
    "category": "",
-   "link": "https://mainichi.jp/articles/20261205/k00/00m/030/023000c"
+   "link": "https://mainichi.jp/articles/20261206/k00/00m/310/016000c"
   },
   {
    "source": "毎日新聞",
-   "title": "「琵琶湖の学びを取り入れたい」ニカラグアの市長、なぜ滋賀へ？",
+   "title": "週末パズル:漢字コネクション　2字の熟語ができるように線で結んで",
    "summary": "",
    "category": "",
-   "link": "https://mainichi.jp/articles/20261205/k00/00m/310/021000c"
+   "link": "https://mainichi.jp/articles/20261203/k00/00m/100/193000c"
   },
   {
    "source": "毎日新聞",
-   "title": "非正規公務員の労働相談、6日全国一斉に　年末の不安増で企画",
+   "title": "中年期の運動習慣、健康寿命延ばす？　要介護化4年遅く",
    "summary": "",
    "category": "",
-   "link": "https://mainichi.jp/articles/20261204/k00/00m/310/120000c"
+   "link": "https://mainichi.jp/articles/20261204/k00/00m/100/186000c"
   },
   {
    "source": "毎日新聞",
-   "title": "神戸市「空室税」条例可決　マンション空き部屋に課税、全国初",
+   "title": "教育のいま:568回で初　東大への異例の検証依頼、背景に浮かぶ国の思惑",
    "summary": "",
    "category": "",
-   "link": "https://mainichi.jp/articles/20261205/k00/00m/310/020000c"
-  },
-  {
-   "source": "毎日新聞",
-   "title": "「己を映す鏡」　イスラエル人書道家が衝撃を受けた「無」の世界",
-   "summary": "",
-   "category": "",
-   "link": "https://mainichi.jp/articles/20261202/k00/00m/200/119000c"
+   "link": "https://mainichi.jp/articles/20261205/k00/00m/100/070000c"
   },
   {
    "source": "読売新聞",
-   "title": "南海高野線と衝突のクマ、生きたまま車両の下敷きに…麻酔銃で駆除",
+   "title": "沖縄の米海兵隊員、酒気帯び運転の疑いで現行犯逮捕…基準値２倍超の酒気",
    "summary": "",
    "category": "",
-   "link": "https://www.yomiuri.co.jp/national/20261204-GYT1T00324/"
+   "link": "https://www.yomiuri.co.jp/national/incident/20261206-GYT1T00036/"
   },
   {
    "source": "読売新聞",
-   "title": "ボルトン米元大統領補佐官に禁錮６月判決…トランプ氏の政敵、罰金３・６億円も",
+   "title": "デフリンピック銀のデフサッカー女子日本代表、高校生に魅力伝える…講師役の岩渕亜依「さらに暮らしやすい社会に」",
    "summary": "",
    "category": "",
-   "link": "https://www.yomiuri.co.jp/world/20261205-GYT1T00138/"
+   "link": "https://www.yomiuri.co.jp/sports/etc/20261205-GYT1T00221/"
   },
   {
    "source": "読売新聞",
-   "title": "「スター・トレック」出演の俳優の名冠し「ジョージ・タケイ・パビリオン」…全米日系博物館",
+   "title": "ヘグセス米国防長官、日本の防衛費増を期待「自国の利害に見合った責任を」",
    "summary": "",
    "category": "",
-   "link": "https://www.yomiuri.co.jp/world/20261205-GYT1T00134/"
+   "link": "https://www.yomiuri.co.jp/world/20261206-GYT1T00034/"
   },
   {
    "source": "読売新聞",
-   "title": "「讃岐うどんで包んだ餃子」、全国コンテスト通販部門で金賞",
+   "title": "元「女王」楠莉奈が最後のトラックレース、陸上・日本選手権１万ｍで８位入賞…「こんなに幸せでいいのか」と笑顔",
    "summary": "",
    "category": "",
-   "link": "https://www.yomiuri.co.jp/national/20261204-GYT1T00362/"
+   "link": "https://www.yomiuri.co.jp/sports/etc/20261205-GYT1T00325/"
   },
   {
    "source": "読売新聞",
-   "title": "日本と太平洋島嶼国が「島サミット」、中国念頭に経済依存への懸念示す",
+   "title": "男女２人がクマに襲われけが、１１月から市街地に出没のクマか…前橋",
    "summary": "",
    "category": "",
-   "link": "https://www.yomiuri.co.jp/world/20261205-GYT1T00090/"
+   "link": "https://www.yomiuri.co.jp/national/incident/20261206-GYT1T00030/"
   },
   {
    "source": "読売新聞",
-   "title": "アユが巨大化した怪獣を「鵜」型のロボットが迎え撃つ！…特撮映画が人気、追加上映も",
+   "title": "福岡県議会、海外視察１週間前に旅行業者への委託費増額…当初契約の最大１０倍・内訳示さず",
    "summary": "",
    "category": "",
-   "link": "https://www.yomiuri.co.jp/culture/cinema/20261204-GYT1T00318/"
+   "link": "https://www.yomiuri.co.jp/national/20261206-GYT1T00005/"
   },
   {
    "source": "読売新聞",
-   "title": "未使用の基金、２７年度予算案から国庫に返納へ…年内にも具体的なルール策定",
+   "title": "ＷＥリーグ千葉が平日昼ゲームに小学生５５０人招待、「ドリブルのキレが良い」と驚く児童も…ファン層拡大へ企画",
    "summary": "",
    "category": "",
-   "link": "https://www.yomiuri.co.jp/politics/20261205-GYT1T00086/"
+   "link": "https://www.yomiuri.co.jp/sports/soccer/general/20261205-GYT1T00226/"
   },
   {
    "source": "読売新聞",
-   "title": "インドから来園のアジアゾウ、赤ちゃん生まれ名前は「アヌーシャ」に",
+   "title": "一粒万倍日や天赦日の「吉日」が動かす令和の開運消費…買い物に求める前向きな気持ち",
    "summary": "",
    "category": "",
-   "link": "https://www.yomiuri.co.jp/national/20261204-GYT1T00346/"
+   "link": "https://www.yomiuri.co.jp/economy/20261202-GYT1T00179/"
   },
   {
    "source": "読売新聞",
-   "title": "マグロのはえ縄漁業実習の水産高生徒３人、不同意わいせつ容疑で逮捕",
+   "title": "「気球から人が落ちた」と１１９番、病院搬送の男性死亡…クリスマスイベントのスタッフか・急浮上した熱気球のバスケット部分から落下",
    "summary": "",
    "category": "",
-   "link": "https://www.yomiuri.co.jp/national/incident/20261202-GYT1T00277/"
+   "link": "https://www.yomiuri.co.jp/national/incident/20261206-GYT1T00012/"
   },
   {
    "source": "読売新聞",
-   "title": "宮崎・都城で鳥インフル、養鶏場で５万３０００羽の殺処分開始…九州で今季初",
+   "title": "【本よみうり堂】１２月１３日（日曜）朝刊で紹介する予定の本",
    "summary": "",
    "category": "",
-   "link": "https://www.yomiuri.co.jp/national/20261205-GYT1T00116/"
+   "link": "https://www.yomiuri.co.jp/culture/book/reviews/20261203-GYT8T00102/"
   },
   {
    "source": "日本経済新聞",
-   "title": "NVIDIA「内部統制に重大な欠陥」　四半期報告を延期",
+   "title": "後継つくれぬ中国・ロシア　上海市トップ失脚に透ける恐怖の心理",
    "summary": "",
    "category": "",
-   "link": "https://www.nikkei.com/article/DGXZQOGN050B40V01C26A2000000/"
+   "link": "https://www.nikkei.com/article/DGXZQOCD281NF0Y6A121C2000000/"
   },
   {
    "source": "日本経済新聞",
-   "title": "ジャンプW杯、伊藤有希が7位　丸山希9位",
+   "title": "米軍、基地で13人殺害の元少佐に銃殺刑執行",
    "summary": "",
    "category": "",
-   "link": "https://www.nikkei.com/article/DGXZQOKC050EN0V01C26A2000000/"
+   "link": "https://www.nikkei.com/article/DGXZQOGN060580W6A201C2000000/"
   },
   {
    "source": "日本経済新聞",
-   "title": "NY円相場、反発　1ドル=160円70〜80銭、米雇用統計受けドル売り",
+   "title": "ノーベル賞125年の光アート、下村脩さんのクラゲ研究もモデルに",
    "summary": "",
    "category": "",
-   "link": "https://www.nikkei.com/article/DGXZQOFL04CN50U6A201C2000000/"
+   "link": "https://www.nikkei.com/article/DGXZQOGR053D80V01C26A2000000/"
   },
   {
    "source": "日本経済新聞",
-   "title": "TSMC、トランプ氏と米で半導体増産表明　NVIDIAフアン氏は登場せず",
+   "title": "ノーベル賞の硤合憲三さん「結果より過程が大事」　受賞控え学校訪問",
    "summary": "",
    "category": "",
-   "link": "https://www.nikkei.com/article/DGXZQOGN04BYA0U6A201C2000000/"
+   "link": "https://www.nikkei.com/article/DGXZQOGR0601G0W6A201C2000000/"
   },
   {
    "source": "日本経済新聞",
-   "title": "世界の銀行にネット暗号解読の脅威　システム改修の前倒し迫る",
+   "title": "上田綺世が公式戦3戦連続ゴール、伊東純也も得点　海外サッカー",
    "summary": "",
    "category": "",
-   "link": "https://www.nikkei.com/article/DGXZQOGN04CR10U6A201C2000000/"
+   "link": "https://www.nikkei.com/article/DGXZQOKC0606M0W6A201C2000000/"
   },
   {
    "source": "日本経済新聞",
-   "title": "NY債券、長期債反発　10年債利回り5.01%　米雇用統計やハイテク株安受け",
+   "title": "群馬・前橋でクマに襲われ男女2人負傷、地下水路から逃走か",
    "summary": "",
    "category": "",
-   "link": "https://www.nikkei.com/article/DGXZQOFL04CVV0U6A201C2000000/"
+   "link": "https://www.nikkei.com/article/DGXZQOUD060860W6A201C2000000/"
   },
   {
    "source": "日本経済新聞",
-   "title": "トランプ氏、FRBに利下げ要求 「誤った考え方変えねば」と批判",
+   "title": "慌ただしい師走を楽しむ　「さみしい男のクリスマス」会を数年ぶりに",
    "summary": "",
    "category": "",
-   "link": "https://www.nikkei.com/article/DGXZQOGN0503B0V01C26A2000000/"
+   "link": "https://www.nikkei.com/article/DGXZQOJC277Y10X21C26A1000000/"
   },
   {
    "source": "日本経済新聞",
-   "title": "シカゴ日本株先物概況・4日　日経平均先物は1635円安の6万0150円",
+   "title": "スキーW杯ジャンプ男子、二階堂蓮が6位　小林陵侑8位",
    "summary": "",
    "category": "",
-   "link": "https://www.nikkei.com/article/DGXZQOFL050250V01C26A2000000/"
+   "link": "https://www.nikkei.com/article/DGXZQOKC0605Q0W6A201C2000000/"
   },
   {
    "source": "日本経済新聞",
-   "title": "世界経済フォーラム次期会長にラガルド氏、ECB総裁を2月退任予定",
+   "title": "スキーW杯複合、葛西優奈が女子4位　葛西春香8位",
    "summary": "",
    "category": "",
-   "link": "https://www.nikkei.com/article/DGXZQOGR138WP0T11C26A1000000/"
+   "link": "https://www.nikkei.com/article/DGXZQOKC0605U0W6A201C2000000/"
   },
   {
    "source": "日本経済新聞",
-   "title": "NYダウ396ドル安　NVIDIA8%安、四半期報告書巡る米報道で",
+   "title": "水俣病被害を世界に伝えたい、ドクさん胎児性患者と対談　水俣市初訪問",
    "summary": "",
    "category": "",
-   "link": "https://www.nikkei.com/article/DGXZQOFL04CY30U6A201C2000000/"
+   "link": "https://www.nikkei.com/article/DGXZQOUD053280V01C26A2000000/"
   }
  ]
 }
