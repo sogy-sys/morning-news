@@ -1,216 +1,335 @@
 {
- "date": "2026年12月13日",
+ "date": "2026年12月14日",
  "lead": "",
  "items": [
   {
-   "source": "毎日新聞",
-   "title": "駅伝365:2冠は「複雑」、早大・吉倉ナヤブが箱根で笑顔を見たいあの人…",
+   "source": "NHK",
+   "title": "今年の漢字は「嵐」 アイドル活動終了や災害受け",
    "summary": "",
    "category": "",
-   "link": "https://mainichi.jp/articles/20261212/k00/00m/050/182000c"
+   "link": "https://news.web.nhk/newsweb/na/nd-20261214de91083"
+  },
+  {
+   "source": "NHK",
+   "title": "“ルフィ”事件で詐欺グループトップに死刑判決 東京地裁",
+   "summary": "",
+   "category": "",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261214de91080"
+  },
+  {
+   "source": "NHK",
+   "title": "【速報中】消費税減税関連法 参議院本会議で可決・成立",
+   "summary": "",
+   "category": "",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261214de91070"
+  },
+  {
+   "source": "NHK",
+   "title": "巨人 松井監督がドラフト1位横浜高校の織田投手と面談",
+   "summary": "",
+   "category": "",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261214de91113"
+  },
+  {
+   "source": "NHK",
+   "title": "日中経済協会 来年3月下旬訪中を中国側に打診 準備本格化",
+   "summary": "",
+   "category": "",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261214de91380"
+  },
+  {
+   "source": "NHK",
+   "title": "常陸宮さま 脳梗塞で入院",
+   "summary": "",
+   "category": "",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261214de91263"
+  },
+  {
+   "source": "NHK",
+   "title": "小泉防衛相 陸自隊員死亡事件受け特別防衛監察の実施を表明",
+   "summary": "",
+   "category": "",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261214de91212"
+  },
+  {
+   "source": "朝日新聞",
+   "title": "犯罪巻き込まれないように　冬休み前の歌舞伎町で大学生ボラが声かけ",
+   "summary": "",
+   "category": "",
+   "link": "http://www.asahi.com/articles/ASVDG2HSKVDGUTIL005M.html?ref=rss"
+  },
+  {
+   "source": "朝日新聞",
+   "title": "「ルフィ」事件、グループ幹部に死刑判決　強盗致死罪で初めて",
+   "summary": "",
+   "category": "",
+   "link": "http://www.asahi.com/articles/ASVDC2HWQVDCUTIL026M.html?ref=rss"
+  },
+  {
+   "source": "朝日新聞",
+   "title": "私的「訓練」事件で特別防衛監察を実施する方針　小泉防衛相が表明",
+   "summary": "",
+   "category": "",
+   "link": "http://www.asahi.com/articles/ASVDG1VGCVDGUTIL018M.html?ref=rss"
+  },
+  {
+   "source": "朝日新聞",
+   "title": "水道管工事で石綿被害、遺族が国を提訴　「給付金が支給されず不当」",
+   "summary": "",
+   "category": "",
+   "link": "http://www.asahi.com/articles/ASVDG2DNKVDGUTIL00MM.html?ref=rss"
+  },
+  {
+   "source": "朝日新聞",
+   "title": "「少林寺じゃ」交番侵入容疑、中学生逮捕　しょうが焼きの肉投げたか",
+   "summary": "",
+   "category": "",
+   "link": "http://www.asahi.com/articles/ASVDG25LBVDGUTIL014M.html?ref=rss"
+  },
+  {
+   "source": "朝日新聞",
+   "title": "「ルフィ」事件から4年、見えてきた匿流の実態　絶えぬ被害に新手法",
+   "summary": "",
+   "category": "",
+   "link": "http://www.asahi.com/articles/ASVDD3G06VDDUTIL01FM.html?ref=rss"
+  },
+  {
+   "source": "朝日新聞",
+   "title": "常陸宮さまが脳梗塞で入院　意識あり、会話もできる状態",
+   "summary": "",
+   "category": "",
+   "link": "http://www.asahi.com/articles/ASVDG1VGXVDGUTIL017M.html?ref=rss"
+  },
+  {
+   "source": "朝日新聞",
+   "title": "「今年の漢字」は「嵐」に決定　京都の清水寺で発表　全国から公募",
+   "summary": "",
+   "category": "",
+   "link": "http://www.asahi.com/articles/ASVDC358HVDCPLZB00VM.html?ref=rss"
+  },
+  {
+   "source": "朝日新聞",
+   "title": "天皇陛下、ベートーベン「第9」演奏会に　14日からの皇室の予定",
+   "summary": "",
+   "category": "",
+   "link": "http://www.asahi.com/articles/ASVDD106TVDDUTIL02CM.html?ref=rss"
+  },
+  {
+   "source": "朝日新聞",
+   "title": "「見ました、リアルタイムで」　久子さま、2026年報道写真展に",
+   "summary": "",
+   "category": "",
+   "link": "http://www.asahi.com/articles/ASVDG14JDVDGUQIP00HM.html?ref=rss"
   },
   {
    "source": "毎日新聞",
-   "title": "裁判Plus 司法のリアル:まるで「ワンピース」と正反対　死刑求刑で「ボス」とされた被告",
+   "title": "織田作之助賞に西川美和さんの「わたしの知らない子どもたち」",
    "summary": "",
    "category": "",
-   "link": "https://mainichi.jp/articles/20261212/k00/00m/040/122000c"
+   "link": "https://mainichi.jp/articles/20261212/k00/00m/200/012000c"
   },
   {
    "source": "毎日新聞",
-   "title": "南京事件89年　中国副首相「日本の軍国主義の復活を許さない」",
+   "title": "防ごう「孤育て」　ワンオペ育児中のお母さん、抱っこ隊が味方",
    "summary": "",
    "category": "",
-   "link": "https://mainichi.jp/articles/20261213/k00/00m/030/064000c"
+   "link": "https://mainichi.jp/articles/20261214/k00/00m/040/172000c"
   },
   {
    "source": "毎日新聞",
-   "title": "リンクサイド:表彰台独占「これほど早く…」　フィギュア強化部長が語る現在地",
+   "title": "駅伝365:「僕たちは土台」東洋大・薄根大河主将、鉄紺復活と後輩への思い",
    "summary": "",
    "category": "",
-   "link": "https://mainichi.jp/articles/20261213/k00/00m/050/056000c"
+   "link": "https://mainichi.jp/articles/20261214/k00/00m/050/139000c"
   },
   {
    "source": "毎日新聞",
-   "title": "特派員の目:中国初の外国人宇宙飛行士、背景にISS引退？＝畠山哲郎",
+   "title": "介護保険料や自己負担に金融所得を反映へ　厚労省が法改正案",
    "summary": "",
    "category": "",
-   "link": "https://mainichi.jp/articles/20261209/k00/00m/030/016000c"
+   "link": "https://mainichi.jp/articles/20261214/k00/00m/100/152000c"
   },
   {
    "source": "毎日新聞",
-   "title": "なぜいまナンシー関？　いとうせいこうさんと考える再評価の波",
+   "title": "殺人や強盗致傷など10の罪問われた49歳被告に無期懲役求刑　埼玉",
    "summary": "",
    "category": "",
-   "link": "https://mainichi.jp/articles/20261211/k00/00m/200/179000c"
+   "link": "https://mainichi.jp/articles/20261214/k00/00m/040/167000c"
   },
   {
    "source": "毎日新聞",
-   "title": "リンクサイド:中井は銀、バースはジュニア金　中庭健介コーチの指導哲学",
+   "title": "中国内陸部・甘粛省でM5.8の地震　61人死亡、121人負傷",
    "summary": "",
    "category": "",
-   "link": "https://mainichi.jp/articles/20261213/k00/00m/050/055000c"
+   "link": "https://mainichi.jp/articles/20261214/k00/00m/030/168000c"
   },
   {
    "source": "毎日新聞",
-   "title": "3m超の羊の絵馬お目見え　2027年えとにちなみ　山形",
+   "title": "ポッドキャスト:激変する人口14億の世界　インドのいま",
    "summary": "",
    "category": "",
-   "link": "https://mainichi.jp/articles/20261212/k00/00m/310/135000c"
+   "link": "https://mainichi.jp/articles/20261211/k00/00m/030/206000c"
   },
   {
    "source": "毎日新聞",
-   "title": "米下院選、全議席確定　民主260議席で上下両院とも多数派奪取",
+   "title": "デジ庁予算を上回る？　消費減税で生じる財政負担の「副作用」",
    "summary": "",
    "category": "",
-   "link": "https://mainichi.jp/articles/20261213/k00/00m/030/057000c"
+   "link": "https://mainichi.jp/articles/20261213/k00/00m/020/094000c"
   },
   {
    "source": "毎日新聞",
-   "title": "まだ毛が抜けていないのか　「死の挨拶」をかみしめて続ける闘い",
+   "title": "知床事故、沈没前の動画を家族が復元「息子の執念が生んだ奇跡」",
    "summary": "",
    "category": "",
-   "link": "https://mainichi.jp/articles/20261212/k00/00m/040/132000c"
+   "link": "https://mainichi.jp/articles/20261214/k00/00m/040/143000c"
+  },
+  {
+   "source": "毎日新聞",
+   "title": "消費税減税は「危険な賭け」　社会保障の持続可能性どうする",
+   "summary": "",
+   "category": "",
+   "link": "https://mainichi.jp/articles/20261214/k00/00m/020/141000c"
   },
   {
    "source": "読売新聞",
-   "title": "「グローバリズムの時代終わった」「米国第一主義が成果」…バンス氏演説、左派伸長に危機感・次期大統領選に布石か",
+   "title": "外国人の免許更新時の個人情報、薬物や窃盗捜査でも不正流用か…「情報のアテをつけるのに便利だった」",
    "summary": "",
    "category": "",
-   "link": "https://www.yomiuri.co.jp/world/20261213-GYT1T00111/"
+   "link": "https://www.yomiuri.co.jp/national/20261211-GYT1T00385/"
   },
   {
    "source": "読売新聞",
-   "title": "ハンドボール男子、ＢＫ刈谷が１１年ぶり３度目の優勝…日本選手権",
+   "title": "「パックマン」にゴミ捨てると、ツリー電飾が点滅…東京・渋谷区の「渋谷キャスト」でイルミネーション",
    "summary": "",
    "category": "",
-   "link": "https://www.yomiuri.co.jp/sports/etc/20261213-GYT1T00109/"
+   "link": "https://www.yomiuri.co.jp/national/20261212-GYT1T00449/"
   },
   {
    "source": "読売新聞",
-   "title": "競馬・阪神ＧＩで１番人気ジーティーマイカ勝利、女性トレーナーとして初のＧＩ制覇…２着シルバーウィル",
+   "title": "大阪市長選、前四條畷市長の東修平氏が出馬意向固める…「コストかけるべきでない」と大阪都構想に反対",
    "summary": "",
    "category": "",
-   "link": "https://www.yomiuri.co.jp/sports/etc/20261213-GYT1T00107/"
+   "link": "https://www.yomiuri.co.jp/election/20261214-GYT1T00321/"
   },
   {
    "source": "読売新聞",
-   "title": "［スキャナー］食品メーカー各社、消費税減税前の価格転嫁急ぐ…４月以降値上げ「理解得られぬ」と前倒し",
+   "title": "［皇室点描］皇族と国民　戦後の絆の物語",
    "summary": "",
    "category": "",
-   "link": "https://www.yomiuri.co.jp/economy/20261212-GYT1T00462/"
+   "link": "https://www.yomiuri.co.jp/koushitsu/20261214-GYT1T00029/"
   },
   {
    "source": "読売新聞",
-   "title": "米中間選挙の連邦下院選、未確定の２選挙区はいずれも共和党候補が勝利…民主党２６０議席・共和党１７５議席で確定",
+   "title": "「ルフィ事件」首謀者の渡辺優樹被告に死刑判決、強盗致死罪での死刑は裁判員裁判で初",
    "summary": "",
    "category": "",
-   "link": "https://www.yomiuri.co.jp/world/20261213-GYT1T00105/"
+   "link": "https://www.yomiuri.co.jp/national/incident/20261214-GYT1T00316/"
   },
   {
    "source": "読売新聞",
-   "title": "視力をほとんど失った「ブラインドアイドル」、恐怖と闘いステージへ…歌って踊る姿で「一歩踏み出すきっかけに」",
+   "title": "女子プロゴルフ協会の小林浩美会長が退任表明、８期１６年「一区切りがつき役割終えたと思う」",
    "summary": "",
    "category": "",
-   "link": "https://www.yomiuri.co.jp/national/20261212-GYT1T00392/"
+   "link": "https://www.yomiuri.co.jp/sports/golf/20261214-GYT1T00319/"
   },
   {
    "source": "読売新聞",
-   "title": "大型クルーズ船「飛鳥２」が相模湾で一時漂流、エンジンに不具合…乗客・乗組員にけがなし",
+   "title": "ＮＹの地下鉄で中国人暴行死、全米で抗議活動広がる…アジア系中心に「捜査徹底」訴え",
    "summary": "",
    "category": "",
-   "link": "https://www.yomiuri.co.jp/national/incident/20261213-GYT1T00102/"
+   "link": "https://www.yomiuri.co.jp/world/20261214-GYT1T00274/"
   },
   {
    "source": "読売新聞",
-   "title": "トランプ氏、ゼレンスキー氏に電話で「モスクワを訪れプーチン氏と直接交渉を」…ロシア寄り姿勢鮮明",
+   "title": "日経平均終値１１１８円高の５万８６８３円…原油先物の急落も追い風、東証プライムの８割超値上がり",
    "summary": "",
    "category": "",
-   "link": "https://www.yomiuri.co.jp/world/20261213-GYT1T00100/"
+   "link": "https://www.yomiuri.co.jp/economy/20261214-GYT1T00314/"
   },
   {
    "source": "読売新聞",
-   "title": "空き店舗を地域の集いの場に、高校生が半年かけ改装…「女優ミラー」や会議用個室も「学校違う人も交流できれば」",
+   "title": "余命知った娘から「残された日々頑張るからね」…町職員が仕掛けた「日本一短い」手紙コンクールに母への「愛情」３万通",
    "summary": "",
    "category": "",
-   "link": "https://www.yomiuri.co.jp/national/20261213-GYT1T00086/"
+   "link": "https://www.yomiuri.co.jp/national/20261212-GYT1T00323/"
   },
   {
    "source": "読売新聞",
-   "title": "「南京事件」８９年記念行事、劉副首相「抗日戦争勝利のため命を捧げた英雄たちを追悼する」",
+   "title": "常陸宮さま、脳梗塞と診断され入院…意識あり会話にも応じられる",
    "summary": "",
    "category": "",
-   "link": "https://www.yomiuri.co.jp/world/20261213-GYT1T00098/"
+   "link": "https://www.yomiuri.co.jp/koushitsu/20261214-GYT1T00309/"
   },
   {
    "source": "日本経済新聞",
-   "title": "首相、トランプ氏に安保強化を説明へ　訪米控え防衛費駆け込み表明",
+   "title": "システムディの27年10月期、純利益11%増　大学向け校務ソフト好調",
    "summary": "",
    "category": "",
-   "link": "https://www.nikkei.com/article/DGXZQOUA105YR0Q6A211C2000000/"
+   "link": "https://www.nikkei.com/article/DGXZQOUF1460D0U6A211C2000000/"
   },
   {
    "source": "日本経済新聞",
-   "title": "吉田杯ジャンプ、佐藤慧一が優勝　葛西紀明13位",
+   "title": "ANA燃油サーチャージ再び過去最高水準　1月発券分から、欧米6.5万円",
    "summary": "",
    "category": "",
-   "link": "https://www.nikkei.com/article/DGXZQOKC1311F0T11C26A2000000/"
+   "link": "https://www.nikkei.com/article/DGXZQOUC146BZ0U6A211C2000000/"
   },
   {
    "source": "日本経済新聞",
-   "title": "名古屋駅クリスマス企画、JR東海と名鉄が初タッグ　駅前の回遊促す",
+   "title": "伊藤沙恵女流四段が初の女流王座奪取　最終局で福間香奈女流王座破る",
    "summary": "",
    "category": "",
-   "link": "https://www.nikkei.com/article/DGXZQOFD098L40Z01C26A2000000/"
+   "link": "https://www.nikkei.com/article/DGXZQOUD144KB0U6A211C2000000/"
   },
   {
    "source": "日本経済新聞",
-   "title": "EV補助金、27年1月登録車から再開で調整　予算確保前提で額は減少",
+   "title": "銅建値、5万円下げ　亜鉛・鉛は上げ",
    "summary": "",
    "category": "",
-   "link": "https://www.nikkei.com/article/DGXZQOUA130N10T11C26A2000000/"
+   "link": "https://www.nikkei.com/article/DGXZQOUB143XD0U6A211C2000000/"
   },
   {
    "source": "日本経済新聞",
-   "title": "中国副首相、追悼式で「日本軍国主義の再燃許さず」　南京事件から89年",
+   "title": "プロ野球・栗山巧　西武一筋25年、「解」なき打撃を追い求め",
    "summary": "",
    "category": "",
-   "link": "https://www.nikkei.com/article/DGXZQOGM113RN0R11C26A2000000/"
+   "link": "https://www.nikkei.com/article/DGXZQODH061180W6A101C2000000/"
   },
   {
    "source": "日本経済新聞",
-   "title": "米中間選挙の全議席確定　大勝の民主党、下院で36年ぶり260議席",
+   "title": "自動運転タクシーnewmo、大田区と提携　27年に客乗せた実証実験",
    "summary": "",
    "category": "",
-   "link": "https://www.nikkei.com/article/DGXZQOGN130Z20T11C26A2000000/"
+   "link": "https://www.nikkei.com/article/DGXZQOUC142JK0U6A211C2000000/"
   },
   {
    "source": "日本経済新聞",
-   "title": "バンス米副大統領「グローバリズムは終焉」　左派への対抗訴え",
+   "title": "トキエア、過去の資金支出を調査　近く結果とりまとめ",
    "summary": "",
    "category": "",
-   "link": "https://www.nikkei.com/article/DGXZQOCB130XP0T11C26A2000000/"
+   "link": "https://www.nikkei.com/article/DGXZQOCC11BBB0R11C26A2000000/"
   },
   {
    "source": "日本経済新聞",
-   "title": "イエメンで拘束施設に空爆、57人死亡か　フーシがサウジ非難",
+   "title": "消費税減税で揺らぐ社会保障　安定財源確保の歴史に逆行",
    "summary": "",
    "category": "",
-   "link": "https://www.nikkei.com/article/DGXZQOCB130W90T11C26A2000000/"
+   "link": "https://www.nikkei.com/article/DGXZQOUA106P60Q6A211C2000000/"
   },
   {
    "source": "日本経済新聞",
-   "title": "カナダとインド、EPA締結　機密共有・安保で協力深化",
+   "title": "日銀大分支店、景気判断5カ月ぶり引き上げ　個人消費と観光が堅調",
    "summary": "",
    "category": "",
-   "link": "https://www.nikkei.com/article/DGXZQOCB130VZ0T11C26A2000000/"
+   "link": "https://www.nikkei.com/article/DGXZQOJC145PN0U6A211C2000000/"
   },
   {
    "source": "日本経済新聞",
-   "title": "トランプ氏「ゼレンスキー氏が停戦を妨害」、声荒らげ非難　英紙報道",
+   "title": "4大監査法人の26年度12%増収　M&A活発で作業増、会計不正対応も",
    "summary": "",
    "category": "",
-   "link": "https://www.nikkei.com/article/DGXZQOCB130UJ0T11C26A2000000/"
+   "link": "https://www.nikkei.com/article/DGXZQOUB104BP0Q6A211C2000000/"
   }
  ]
 }
